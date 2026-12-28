@@ -1,6 +1,6 @@
-# kill_Apple_Classroom
+# kill_Apple_Classroom_mac
 </h3>
-<h3>!!The Ki11_Apple_Classroom.app.zip file can only stop the classroom for 60 seconds, download the Ki11_Apple_Classroom 4ever.app.zip version to stop the classroom continuously!!</h3>
+<h3>!!The “Ki11_Apple_Classroom.app.zip“ file can only stop the classroom for 60 seconds, download the “Ki11_Apple_Classroom 4ever.app.zip“ version to stop the classroom continuously!!</h3>
 <h5>This mac shortcut kills Apple Classroom's screen sharing/information upload process without sudo privileges and will always keep the internet accessible.</h5>
 <h5>The teacher's classroom app will show that your device is offline.</h5>
 <h5>Just like this:</h5>
